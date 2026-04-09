@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Phonics Kids Learn",
+  "description": "An educational app for preschool children to learn English phonics using the Oxford Phonics World method.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
